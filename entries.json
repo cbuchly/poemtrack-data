@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20",
+ "updated": "2026-12-01",
  "entries": [
   {
    "name": "Barrow Street",
@@ -29,9 +29,9 @@
    "status": "tba",
    "opens": null,
    "closes": null,
-   "fee": "Check site",
+   "fee": "Free",
    "url": "https://theinterpretershouse.org",
-   "note": "Closed per Chill Subs; windows not found.",
+   "note": "Three issues a year (Feb, Jun, Oct); windows not found.",
    "list": "approved"
   },
   {
@@ -158,11 +158,11 @@
   {
    "name": "Stone Poetry Quarterly",
    "type": "journal",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2027-01-31",
    "fee": "$3",
-   "url": "https://stonepoetryjournal.com",
+   "url": "https://stonepoetryquarterly.submittable.com/submit",
    "note": "Four windows: Sep-Oct, Dec-Jan, Mar-Apr, Jun-Jul.",
    "list": "approved"
   },
@@ -180,45 +180,45 @@
   {
    "name": "Steam Ticket",
    "type": "journal",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2027-03-01",
    "fee": "Free",
    "url": "https://uwlax.edu/academics/department/english/publications/steam-ticket/submissions",
-   "note": "Email submissions; close date based on last year.",
+   "note": "Email submissions; 3-5 poems, 50 lines max. Pays in copies.",
    "list": "approved"
   },
   {
    "name": "Flora Fiction",
    "type": "journal",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2026-12-31",
-   "fee": "Check site",
+   "fee": "Free",
    "url": "https://florafiction.com",
-   "note": "Windows: Jan 28-Feb 28, Jul 1-Aug 17, Oct 1-30, Dec 1-31.",
+   "note": "Print windows: Jan 28-Feb 28, Jul 1-Aug 17, Oct 1-30, Dec 1-31.",
    "list": "approved"
   },
   {
    "name": "Hoot",
    "type": "journal",
-   "status": "open",
-   "opens": "2026-10-01",
-   "closes": "2026-11-27",
-   "fee": "$2 online (free by mail)",
-   "url": "https://hootreview.com",
+   "status": "upcoming",
+   "opens": "2027-01-01",
+   "closes": "2027-03-01",
+   "fee": "$2",
+   "url": "https://hootreview.com/submissions",
    "note": "Windows: Jan 1-Mar 1, Jun 1-Aug 1, Oct 1-Nov 27. Poems under 10 lines.",
    "list": "approved"
   },
   {
    "name": "Blackbox Manifold",
    "type": "journal",
-   "status": "tba",
+   "status": "yearround",
    "opens": null,
    "closes": null,
-   "fee": "Check site",
-   "url": "",
-   "note": "No submission info found.",
+   "fee": "Free",
+   "url": "https://blackboxmanifold.sites.sheffield.ac.uk/submissions",
+   "note": "UK (Univ. of Sheffield); email submissions, 2-5 poems; no simultaneous subs.",
    "list": "approved"
   },
   {
@@ -249,9 +249,9 @@
    "status": "open",
    "opens": "2026-11-15",
    "closes": "2027-01-15",
-   "fee": "Check site (charges a fee)",
-   "url": "https://thefourthriver.com",
-   "note": "Windows: Jul 15-Sep 15 & Nov 15-Jan 15.",
+   "fee": "$3",
+   "url": "https://4thriver.submittable.com/submit",
+   "note": "Windows: Jul 15-Sep 15 (print) & Nov 15-Jan 15 (digital). BIPOC category fee-free.",
    "list": "approved"
   },
   {
@@ -261,8 +261,8 @@
    "opens": null,
    "closes": null,
    "fee": "Free",
-   "url": "https://chillsubs.com/magazine/feral-journal",
-   "note": "Email submissions; themed calls announced per issue.",
+   "url": "https://feralpoetry.net/submissions/",
+   "note": "Poetry temporarily closed (Duotrope, Sep 2026); themed calls announced per issue.",
    "list": "approved"
   },
   {
@@ -290,12 +290,12 @@
   {
    "name": "Yanaguana",
    "type": "journal",
-   "status": "open",
+   "status": "yearround",
    "opens": null,
-   "closes": "2027-01-15",
-   "fee": "Check site",
+   "closes": null,
+   "fee": "$3",
    "url": "https://voicesdelaluna.submittable.com/submit",
-   "note": "Deadlines Jan 15 (Spring/Summer) & Jul 15 (Fall/Winter).",
+   "note": "Rolling; work sent after Oct 1 considered for Spring/Summer issue, after Apr 1 for Fall/Winter.",
    "list": "approved"
   },
   {
@@ -317,7 +317,7 @@
    "closes": null,
    "fee": "Check site",
    "url": "https://deanza.edu/english/creative-writing/red-wheelbarrow.html",
-   "note": "National edition by email; Poetry Prize deadline was Jul 31, 2026.",
+   "note": "National edition by email; Poetry Prize ($15) usually Apr 1-Jul 31.",
    "list": "approved"
   },
   {
@@ -326,20 +326,20 @@
    "status": "tba",
    "opens": null,
    "closes": null,
-   "fee": "Check site",
+   "fee": "Free",
    "url": "https://giganticsequins.submittable.com/submit",
-   "note": "Has open reading periods; dates not found.",
+   "note": "Semi-permanent hiatus (P&W); past reading period Nov 1-Jan 15.",
    "list": "approved"
   },
   {
    "name": "Boundless (RGV International Poetry Festival anthology)",
    "type": "journal",
-   "status": "tba",
+   "status": "open",
    "opens": null,
-   "closes": null,
-   "fee": "Check site",
-   "url": "https://www.valleypoetryfest.org",
-   "note": "Annual anthology tied to Apr festival (Apr 22-25, 2027); call usually opens in winter.",
+   "closes": "2026-12-31",
+   "fee": "Free",
+   "url": "https://www.valleypoetryfest.org/boundless-anthology",
+   "note": "Email submissions, up to 3 poems; tied to Apr 22-25, 2027 festival.",
    "list": "approved"
   },
   {
@@ -405,7 +405,7 @@
    "closes": "2027-03-31",
    "fee": "$4",
    "url": "https://tahomaliteraryreview.submittable.com/submit",
-   "note": "Windows: Jan 15-Mar 31 & Aug 1-Oct 15/31. Pays $55 per poem.",
+   "note": "Windows: Jan 15-Mar 31 & Aug 15-Oct 31. Pays $55 for poetry.",
    "list": "approved"
   },
   {
@@ -433,12 +433,12 @@
   {
    "name": "Atlanta Review",
    "type": "journal",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
-   "fee": "Check site",
-   "url": "https://atlantareview.submittable.com",
-   "note": "Reading periods vary & close when cap is reached. Dan Veach Prize (younger poets) Apr 15-Jun 15.",
+   "status": "upcoming",
+   "opens": "2027-01-01",
+   "closes": "2027-03-01",
+   "fee": "$3.50",
+   "url": "https://atlantareview.submittable.com/submit",
+   "note": "Reading periods Jan 1-Mar 1 & Sep 15-Dec 1; close early when cap reached. Dan Veach Prize Apr 1-Jun 1.",
    "list": "approved"
   },
   {
@@ -477,23 +477,23 @@
   {
    "name": "Broadsided",
    "type": "journal",
-   "status": "tba",
+   "status": "yearround",
    "opens": null,
    "closes": null,
    "fee": "$3",
-   "url": "https://broadsidedpress.submittable.com/",
-   "note": "Check Submittable for open calls.",
+   "url": "https://broadsidedpress.submittable.com/submit",
+   "note": "Poems of 25 lines or fewer; editors review submissions twice a year (Dec & Jun).",
    "list": "approved"
   },
   {
    "name": "Salt Hill Journal",
    "type": "journal",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2027-01-31",
    "fee": "Check site",
    "url": "https://salthill.submittable.com/",
-   "note": "Windows: Jul-Aug & Dec-Jan.",
+   "note": "Windows: Jul-Aug & Dec-Jan. No pay.",
    "list": "approved"
   },
   {
@@ -521,12 +521,12 @@
   {
    "name": "River Heron Review",
    "type": "journal",
-   "status": "open",
-   "opens": "2026-09-01",
-   "closes": "2026-11-30",
-   "fee": "Check site",
+   "status": "upcoming",
+   "opens": "2027-03-01",
+   "closes": "2027-05-31",
+   "fee": "$3",
    "url": "https://www.riverheronreview.com/submit",
-   "note": "Windows: Mar 1-May 31 & Sep 1-Nov 30. Next window opens Mar 1, 2027.",
+   "note": "Windows: Mar 1-May 31 & Sep 1-Nov 15.",
    "list": "approved"
   },
   {
@@ -543,34 +543,34 @@
   {
    "name": "Atlanta Review Chapbook Competition",
    "type": "press",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
-   "closes": null,
+   "closes": "2026-12-31",
    "fee": "$25",
    "url": "https://atlantareview.submittable.com",
-   "note": "Opens Dec 1, 2026 (Duotrope); close date not found.",
+   "note": "Dec 1-31 or until 200 entries. $500 & 25 copies.",
    "list": "approved"
   },
   {
    "name": "Lamar University Literary Press",
    "type": "press",
-   "status": "open",
-   "opens": "2026-11-01",
-   "closes": "2026-11-30",
-   "fee": "Check site",
+   "status": "upcoming",
+   "opens": "2027-04-01",
+   "closes": "2027-04-30",
+   "fee": "$10",
    "url": "https://lamar.edu/forms/arts-and-sciences/literary-press/manuscript-submission.html",
-   "note": "Reads in Apr & Nov.",
+   "note": "Reads in Apr & Nov only. No prose poem collections.",
    "list": "approved"
   },
   {
    "name": "The Sandy River Review",
    "type": "journal",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
-   "fee": "Check site",
-   "url": "https://www.chillsubs.com/magazine/the-sandy-river-review",
-   "note": "Annual print issue with one yearly reading period; dates not found.",
+   "status": "open",
+   "opens": "2026-11-15",
+   "closes": "2027-01-31",
+   "fee": "Free",
+   "url": "https://sandyriverreview.com/submit-to-the-sandy/",
+   "note": "Annual print issue with one yearly reading period.",
    "list": "approved"
   },
   {
@@ -598,20 +598,20 @@
   {
    "name": "Red Rock Review",
    "type": "journal",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2027-02-28",
    "fee": "Check site",
    "url": "https://redrockreview.submittable.com/submit",
-   "note": "Windows: Jul 1-Sep 30 & Dec 1-Feb 28.",
+   "note": "Windows: Jul 1-Sep 30 & Dec 1-Feb 28. May close early if monthly cap reached.",
    "list": "approved"
   },
   {
    "name": "Jelly Bucket",
    "type": "journal",
-   "status": "open",
-   "opens": "2026-07-01",
-   "closes": "2026-12-01",
+   "status": "upcoming",
+   "opens": "2027-07-01",
+   "closes": "2027-12-01",
    "fee": "$3",
    "url": "https://jellybucket.submittable.com",
    "note": "Annual window Jul 1-Dec 1.",
@@ -658,7 +658,7 @@
    "closes": null,
    "fee": "$3",
    "url": "https://louisville.edu/miraclemonocle/submit.html",
-   "note": "Re-opens in Jan; closes when caps are reached.",
+   "note": "Re-opens in early Jan; closes when caps are reached.",
    "list": "approved"
   },
   {
@@ -686,11 +686,11 @@
   {
    "name": "Pleiades",
    "type": "journal",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2026-12-31",
    "fee": "Free",
-   "url": "https://pleiadesmag.com",
+   "url": "https://pleiadesmag.com/submissions/",
    "note": "Open in Jun & Dec. Prufer Poetry Prize in Oct ($20).",
    "list": "approved"
   },
@@ -702,7 +702,7 @@
    "closes": "2027-01-31",
    "fee": "Check site",
    "url": "https://tracefossilsreview.submittable.com",
-   "note": "Windows: Dec-Jan, Mar-Apr, Jun-Jul, Sep-Oct.",
+   "note": "Windows: Dec-Jan, Mar-Apr, Jun-Jul, Sep-Oct. Dec call not posted yet as of Dec 1.",
    "list": "approved"
   },
   {
@@ -741,9 +741,9 @@
   {
    "name": "The Shore",
    "type": "journal",
-   "status": "open",
-   "opens": "2026-10-01",
-   "closes": "2026-12-01",
+   "status": "upcoming",
+   "opens": "2027-01-01",
+   "closes": "2027-03-01",
    "fee": "Free",
    "url": "https://www.theshorepoetry.org",
    "note": "Windows: Jan 1-Mar 1, Apr 1-Jun 1, Jul 1-Sep 1, Oct 1-Dec 1. Email submissions.",
@@ -763,12 +763,12 @@
   {
    "name": "Bracken",
    "type": "journal",
-   "status": "open",
-   "opens": "2026-10-01",
-   "closes": "2026-11-30",
+   "status": "upcoming",
+   "opens": "2027-03-01",
+   "closes": "2027-04-30",
    "fee": "$3",
    "url": "https://brackenmagazine.submittable.com/",
-   "note": "Windows: Oct 1-Nov 30 & Mar 1-Apr 30. Pays $30 per poem.",
+   "note": "Windows: Mar 1-Apr 30 & Oct 1-Nov 30. Pays $30 per poem.",
    "list": "approved"
   },
   {
@@ -812,7 +812,7 @@
    "closes": "2027-03-15",
    "fee": "$3",
    "url": "https://benningtonreview.org/submit",
-   "note": "Dates based on 2026 window.",
+   "note": "Dates estimated from 2026.",
    "list": "approved"
   },
   {
@@ -829,23 +829,23 @@
   {
    "name": "Jenny Magazine",
    "type": "journal",
-   "status": "tba",
+   "status": "upcoming",
    "opens": null,
-   "closes": null,
+   "closes": "2027-02-05",
    "fee": "Free",
    "url": "https://jennymag.submittable.com/submit",
-   "note": "Youngstown State; one call per year, dates not posted yet.",
+   "note": "Youngstown State; one call per year. Issue 25 (open issue) deadline Feb 5, 2027.",
    "list": "approved"
   },
   {
    "name": "Blood Orange Review",
    "type": "journal",
-   "status": "tba",
+   "status": "open",
    "opens": null,
-   "closes": null,
-   "fee": "Check site",
-   "url": "https://bloodorangereview.submittable.com/",
-   "note": "Annual contest Apr 30-May 15 ($10). General reading dates not posted.",
+   "closes": "2027-04-01",
+   "fee": "$3",
+   "url": "https://bloodorangereview.submittable.com/submit/54424/poetry",
+   "note": "General submissions open ($3, up to 5 poems). Annual contest Apr 30-May 15 ($10).",
    "list": "approved"
   },
   {
@@ -862,12 +862,12 @@
   {
    "name": "Black Fox Literary Magazine",
    "type": "journal",
-   "status": "open",
-   "opens": "2026-07-01",
-   "closes": "2026-11-30",
-   "fee": "Free (paid options available)",
-   "url": "https://blackfoxlit.submittable.com/",
-   "note": "Windows: Jan 1-May 31 & Jul 1-Nov 30. Free slots close early if monthly cap reached. Pays $20.",
+   "status": "upcoming",
+   "opens": "2027-01-01",
+   "closes": "2027-05-31",
+   "fee": "Free",
+   "url": "https://blackfoxlit.submittable.com/submit",
+   "note": "Windows: Jan 1-May 31 & Jul 1-Nov 30. Free slots close early if monthly cap reached. Dates estimated from 2026.",
    "list": "approved"
   },
   {
@@ -895,12 +895,12 @@
   {
    "name": "Acumen",
    "type": "journal",
-   "status": "tba",
-   "opens": null,
+   "status": "open",
+   "opens": "2026-11-21",
    "closes": null,
    "fee": "Free",
    "url": "https://acumen-poetry.co.uk/submissions-guide/",
-   "note": "UK. Planned to reopen in Nov 2026; check site. No simultaneous submissions.",
+   "note": "UK. Reopened Nov 21, 2026; no close date posted. No simultaneous submissions.",
    "list": "approved"
   },
   {
@@ -917,12 +917,12 @@
   {
    "name": "The Fiddlehead",
    "type": "journal",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
-   "fee": "$5 for international (US) writers",
+   "status": "upcoming",
+   "opens": "2027-09-15",
+   "closes": "2027-10-15",
+   "fee": "$5",
    "url": "https://thefiddlehead.ca/submit",
-   "note": "Canada. General submissions closed now; Jan-Mar window is Canadians only. Mailed submissions accepted year-round. Poetry contest deadline Dec 1.",
+   "note": "Canada. Jan 1-31 window is Canadians only; Sep 15-Oct 15 window open to all. Mailed submissions accepted year-round.",
    "list": "approved"
   },
   {
@@ -944,18 +944,18 @@
    "closes": "2027-01-15",
    "fee": "Free",
    "url": "https://molecule.submittable.com/submit",
-   "note": "Everything 50 words or less. Windows: Dec 1-Jan 15 & Jun 1-Jul 15.",
+   "note": "Everything 50 words or less. Windows: Dec 1-Jan 15 & Jun 1-Jul 15. Dec call not posted yet as of Dec 1.",
    "list": "approved"
   },
   {
    "name": "Rat's Ass Review",
    "type": "journal",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
+   "status": "upcoming",
+   "opens": "2027-01-01",
+   "closes": "2027-01-31",
    "fee": "Free",
-   "url": "https://www.chillsubs.com/magazine/rats-ass-review",
-   "note": "Email submissions with per-issue deadlines; next deadline not found.",
+   "url": "https://ratsassreview.net/?page_id=81",
+   "note": "Email submissions; reads Jan 1-31 & Jul 1-31.",
    "list": "approved"
   },
   {
@@ -983,23 +983,23 @@
   {
    "name": "Whale Road Review",
    "type": "journal",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
-   "fee": "Check site",
-   "url": "https://duotrope.com/listing/17468/whale-road-review",
-   "note": "Quarterly; short poems. Dates not found.",
+   "status": "open",
+   "opens": "2026-12-01",
+   "closes": "2026-12-15",
+   "fee": "Free",
+   "url": "https://whaleroadreview.com",
+   "note": "Reads Jun 1-15 & Dec 1-15; short poems. One submission per period.",
    "list": "approved"
   },
   {
    "name": "Third Wednesday",
    "type": "journal",
-   "status": "tba",
+   "status": "open",
    "opens": null,
    "closes": null,
-   "fee": "Check site",
-   "url": "https://thirdwednesdaymagazine.submittable.com",
-   "note": "Quarterly print; pays $3. Dates not found.",
+   "fee": "Free",
+   "url": "https://thirdwednesdaymagazine.submittable.com/submit",
+   "note": "Quarterly print; pays $3. Reading for Winter issue (late Dec 2026); up to 3 poems.",
    "list": "approved"
   },
   {
@@ -1016,12 +1016,12 @@
   {
    "name": "Rust & Moth",
    "type": "journal",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
-   "closes": "2026-12-21",
+   "closes": "2026-12-20",
    "fee": "Free",
-   "url": "https://rustandmoth.com",
-   "note": "Short windows: Mar, Jun, Sep, Dec (1st-20th/21st).",
+   "url": "https://rustandmoth.com/submissions",
+   "note": "Short windows: Mar, Jun, Sep, Dec (1st-20th).",
    "list": "approved"
   },
   {
@@ -1033,17 +1033,6 @@
    "fee": "Free",
    "url": "https://doorisajarmagazine.net",
    "note": "",
-   "list": "approved"
-  },
-  {
-   "name": "The Pedestal Magazine",
-   "type": "journal",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
-   "fee": "Check site",
-   "url": "https://chillsubs.com/magazine/pedestal-magazine",
-   "note": "Short themed windows per issue; next not posted.",
    "list": "approved"
   },
   {
@@ -1082,12 +1071,12 @@
   {
    "name": "Hunger Mountain",
    "type": "journal",
-   "status": "open",
-   "opens": "2026-09-01",
-   "closes": "2026-11-30",
-   "fee": "Check site (charges a fee)",
+   "status": "upcoming",
+   "opens": "2027-02-01",
+   "closes": "2027-04-30",
+   "fee": "Check site",
    "url": "https://hungermtn.submittable.com/",
-   "note": "Windows: Feb 1-Apr 30 & Sep 1-Nov 30.",
+   "note": "Windows: Feb 1-Apr 30 & Sep 1-Nov 30. No pay.",
    "list": "approved"
   },
   {
@@ -1126,12 +1115,12 @@
   {
    "name": "Thimble Literary Magazine",
    "type": "journal",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
+   "status": "open",
+   "opens": "2026-11-01",
+   "closes": "2026-12-15",
    "fee": "Free",
    "url": "https://thimblelitmag.com/submissions",
-   "note": "Opens for each quarterly issue; email submissions.",
+   "note": "Quarterly; email submissions of 2-3 poems. Current window Nov 1-Dec 15.",
    "list": "approved"
   },
   {
@@ -1181,12 +1170,12 @@
   {
    "name": "Stirring: A Literary Collection",
    "type": "journal",
-   "status": "tba",
+   "status": "yearround",
    "opens": null,
    "closes": null,
    "fee": "Free",
    "url": "https://www.stirringlit.com/submit",
-   "note": "Usually reads on rolling basis; currently listed as closed.",
+   "note": "Email up to 5 poems in body of email; reads on rolling basis.",
    "list": "approved"
   },
   {
@@ -1195,9 +1184,9 @@
    "status": "tba",
    "opens": null,
    "closes": null,
-   "fee": "Check site (charges a fee)",
+   "fee": "Check site",
    "url": "https://chautauqua.submittable.com/submit",
-   "note": "Themed issues; Spring 2027 theme is The Metamorphic Issue. Closes when it hits its cap.",
+   "note": "Themed issues; Spring 2027 theme is The Metamorphic Issue. Opened Oct 15, 2026 & has closed after reaching cap.",
    "list": "approved"
   },
   {
@@ -1206,9 +1195,9 @@
    "status": "tba",
    "opens": null,
    "closes": null,
-   "fee": "Free (50 free slots a month; tip jar otherwise)",
+   "fee": "Free",
    "url": "https://www.trampset.org/submissions",
-   "note": "Site says submissions will open soon. Pays for accepted work.",
+   "note": "Closed until 2027; reopening date not posted. Pays $30 for accepted work.",
    "list": "approved"
   },
   {
@@ -1271,21 +1260,21 @@
    "type": "press",
    "status": "open",
    "opens": null,
-   "closes": "2026-12-31",
-   "fee": "$20",
+   "closes": "2027-03-07",
+   "fee": "$5",
    "url": "https://aprilgloamingpublishing.submittable.com/submit/345318/2027-apogee-poetry-chapbook-award-submissions",
-   "note": "25-50 pages. Close date is approximate.",
+   "note": "25-50 pages. Winner published Summer 2027.",
    "list": "approved"
   },
   {
    "name": "Vallum Chapbook Award",
    "type": "press",
-   "status": "tba",
+   "status": "upcoming",
    "opens": null,
-   "closes": null,
-   "fee": "$30 (US/international)",
+   "closes": "2027-04-30",
+   "fee": "$30",
    "url": "https://vallummag.com/guidelines-chapbook-award",
-   "note": "15-30 pages; $300 prize. Deadline has usually been around Apr 30.",
+   "note": "15-30 pages; $300 prize. Dates estimated from 2026.",
    "list": "approved"
   },
   {
@@ -1303,11 +1292,11 @@
    "name": "New Michigan Press / DIAGRAM Chapbook Contest",
    "type": "press",
    "status": "upcoming",
-   "opens": "2027-01-01",
-   "closes": "2027-04-30",
-   "fee": "$28",
+   "opens": null,
+   "closes": "2027-04-23",
+   "fee": "$30",
    "url": "https://thediagram.com/contest.html",
-   "note": "$1,000 prize; 18-44 pages, any genre. 2027 dates estimated from 2026.",
+   "note": "$1,000 prize; 18-44 pages, any genre. Site lists Apr 23, 2027 deadline ($24 by mail).",
    "list": "approved"
   },
   {
@@ -1335,21 +1324,21 @@
   {
    "name": "William D. Barney Memorial Chapbook Contest",
    "type": "press",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
-   "fee": "$15 PST members / $25 Texas non-members",
+   "status": "upcoming",
+   "opens": "2027-01-01",
+   "closes": "2027-03-01",
+   "fee": "$15-25",
    "url": "https://poetrysocietyoftexas.org/contests/chapbook-contest/",
-   "note": "Texas residents or Poetry Society of Texas members only. Mail-in entries.",
+   "note": "Texas residents or Poetry Society of Texas members only. Email entries; dates estimated from 2026.",
    "list": "approved"
   },
   {
    "name": "Tupelo Press: Snowbound Chapbook Award",
    "type": "press",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2027-02-28",
-   "fee": "$25",
+   "fee": "$30",
    "url": "https://tupelopress.org/snowbound-chapbook-award",
    "note": "$1,000 prize; 20-36 pages.",
    "list": "approved"
@@ -1511,12 +1500,12 @@
   {
    "name": "Plan B Press",
    "type": "press",
-   "status": "open",
-   "opens": "2026-06-01",
-   "closes": "2026-11-30",
+   "status": "yearround",
+   "opens": null,
+   "closes": null,
    "fee": "Free",
    "url": "https://www.pw.org/small_presses/plan_b_press",
-   "note": "Chapbooks; reads Jun 1-Nov 30. No simultaneous submissions. Its chapbook contest is closed permanently.",
+   "note": "Chapbooks; reads year-round. No simultaneous submissions. Its chapbook contest is closed permanently.",
    "list": "approved"
   },
   {
@@ -1698,12 +1687,12 @@
   {
    "name": "Gunpowder Press: John Ridland Prize",
    "type": "press",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
-   "fee": "Check site",
-   "url": "https://gunpowderpress.com/?p=1350",
-   "note": "Dates are posted on Gunpowder's Submittable page.",
+   "status": "open",
+   "opens": "2026-09-01",
+   "closes": "2026-12-31",
+   "fee": "$25",
+   "url": "https://gunpowderpress.submittable.com/submit",
+   "note": "Book-length manuscripts (48-100 pages) by US poets 55 & older. $500 prize; $30 fee includes winning book.",
    "list": "approved"
   },
   {
@@ -1755,10 +1744,10 @@
    "type": "press",
    "status": "upcoming",
    "opens": "2027-01-01",
-   "closes": "2027-05-15",
-   "fee": "$22",
-   "url": "https://duotrope.com/contest/ghost-peach-press-prize-in-poetry-27811",
-   "note": "$1,000 prize; 48-90 pages. Atlanta.",
+   "closes": "2027-04-30",
+   "fee": "$25",
+   "url": "https://ghostpeachpress.com/poetry/",
+   "note": "$1,000 prize; 48-90 pages, poets with no more than one prior book. Atlanta.",
    "list": "approved"
   },
   {
@@ -1874,12 +1863,12 @@
   {
    "name": "Wolfson Press Poetry Chapbook Prize",
    "type": "press",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
+   "status": "open",
+   "opens": "2026-10-01",
+   "closes": "2027-03-21",
    "fee": "$15",
    "url": "https://wolfsonpress.submittable.com/submit",
-   "note": "$500 prize; 25-40 pages. Indiana University South Bend.",
+   "note": "$500 prize & 50 copies; 25-40 pages. Indiana University South Bend.",
    "list": "approved"
   },
   {
@@ -1943,7 +1932,7 @@
    "status": "upcoming",
    "opens": "2027-01-01",
    "closes": "2027-03-31",
-   "fee": "Check site (charges a fee)",
+   "fee": "$30",
    "url": "https://fourwaybooks.com/site/levis-prize/",
    "note": "$1,000 prize; full-length, any publication history.",
    "list": "approved"
@@ -1973,12 +1962,12 @@
   {
    "name": "BOA Editions: A. Poulin, Jr. Poetry Prize",
    "type": "press",
-   "status": "open",
-   "opens": "2026-08-01",
-   "closes": "2026-11-30",
-   "fee": "Check site (charges a fee)",
+   "status": "upcoming",
+   "opens": "2027-08-01",
+   "closes": "2027-11-30",
+   "fee": "$30",
    "url": "https://boaeditions.org/submissions/",
-   "note": "First books only; $1,000 prize. Mail-in, postmarked by Nov 30.",
+   "note": "First books only; $1,000 prize. Online or mail, postmarked by Nov 30. Dates estimated from 2026.",
    "list": "approved"
   },
   {
@@ -2052,10 +2041,10 @@
    "type": "press",
    "status": "upcoming",
    "opens": "2027-01-01",
-   "closes": "2027-02-15",
+   "closes": "2027-01-31",
    "fee": "$34",
    "url": "https://sarabandebooks.org/morton",
-   "note": "Full-length, 48+ pages. Sarabande also runs chapbook prize (Apr & Oct) & Jul open period.",
+   "note": "$2,000 prize; 48+ pages. Dates estimated from 2026. Sarabande also runs chapbook prize (Apr & Oct) & Jul open period.",
    "list": "approved"
   },
   {
@@ -2141,9 +2130,9 @@
    "status": "tba",
    "opens": null,
    "closes": null,
-   "fee": "$5",
+   "fee": "$5-7",
    "url": "https://stillhousepress.submittable.com",
-   "note": "Genre rotates each year (Nov-Mar window). Current cycle isn't poetry. Poetry manuscripts run 50-75 pages.",
+   "note": "Genre rotates each call; Fall 2026 call was speculative fiction. Poetry manuscripts run 50-75 pages.",
    "list": "approved"
   },
   {
@@ -2154,7 +2143,7 @@
    "closes": "2027-01-15",
    "fee": "$25",
    "url": "https://newamericanpress.com/category/new-american-poetry-prize/",
-   "note": "$1,500 prize; 48+ pages. Deadline is often extended.",
+   "note": "$1,500 prize; 48+ pages. Dates estimated from 2026; deadline often extended.",
    "list": "approved"
   },
   {
@@ -2215,12 +2204,12 @@
   {
    "name": "Green Writers Press",
    "type": "press",
-   "status": "tba",
-   "opens": null,
-   "closes": null,
+   "status": "upcoming",
+   "opens": "2027-03-01",
+   "closes": "2027-06-01",
    "fee": "Free",
    "url": "https://greenwriterspressbooks.submittable.com/",
-   "note": "Vermont; environmental focus. Opens occasional calls (2025's ran until Jun 1).",
+   "note": "Vermont; environmental focus. Poetry-only reading period.",
    "list": "approved"
   },
   {
@@ -2303,23 +2292,23 @@
   {
    "name": "Meridian",
    "type": "journal",
-   "status": "open",
-   "opens": "2026-08-20",
-   "closes": "2026-11-30",
-   "fee": "Check site (charges a fee)",
+   "status": "upcoming",
+   "opens": "2027-08-20",
+   "closes": "2027-11-30",
+   "fee": "Check site",
    "url": "https://readmeridian.org/submit.php",
-   "note": "University of Virginia annual; publishes in May.",
+   "note": "University of Virginia annual; publishes in May. Editors' Prize ($12) open Nov-mid Jan.",
    "list": "suggested"
   },
   {
    "name": "Black Lawrence Press",
    "type": "press",
-   "status": "open",
-   "opens": "2026-11-01",
-   "closes": "2026-11-30",
-   "fee": "Buy a discounted BLP book ($14)",
+   "status": "upcoming",
+   "opens": "2027-06-01",
+   "closes": "2027-06-30",
+   "fee": "$14 (book)",
    "url": "https://blacklawrencepress.com/submissions-and-contests/open-reading-periods/",
-   "note": "Full-length & chapbook (16-36 pages). Also reads Jun 1-30.",
+   "note": "Full-length & chapbook via Subfolio. Reads Jun 1-30 & Nov 1-30.",
    "list": "suggested"
   },
   {
@@ -2358,7 +2347,7 @@
   {
    "name": "Green Linden Press (chapbooks)",
    "type": "press",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2027-03-21",
    "fee": "$15",
@@ -2435,12 +2424,12 @@
   {
    "name": "Marsh Hawk Press Poetry Prize",
    "type": "press",
-   "status": "upcoming",
+   "status": "open",
    "opens": "2026-12-01",
    "closes": "2027-04-30",
    "fee": "$30",
    "url": "https://marshhawkpress.org/poetry-prize/2027-marsh-hawk-press-poetry-prizes/",
-   "note": "$2,000 prize; full-length.",
+   "note": "$2,000 prize; full-length (48-84 pages).",
    "list": "suggested"
   },
   {
@@ -2450,8 +2439,8 @@
    "opens": null,
    "closes": "2027-01-15",
    "fee": "$27",
-   "url": "https://www.pw.org/writing_contests/book_contest_4",
-   "note": "$1,200 prize; full-length.",
+   "url": "https://longleafpress.submittable.com/submit",
+   "note": "$1,200 prize; full-length, 50+ pages.",
    "list": "suggested"
   },
   {
@@ -2490,12 +2479,12 @@
   {
    "name": "Lynx House Press: Blue Lynx Prize",
    "type": "press",
-   "status": "upcoming",
-   "opens": "2027-01-15",
-   "closes": "2027-05-15",
+   "status": "tba",
+   "opens": null,
+   "closes": null,
    "fee": "$28",
    "url": "https://lynxhousepress.submittable.com",
-   "note": "$2,000 prize; 48+ pages.",
+   "note": "$2,000 prize; 48+ pages. Next dates not announced.",
    "list": "suggested"
   },
   {
@@ -2503,7 +2492,7 @@
    "type": "press",
    "status": "open",
    "opens": null,
-   "closes": "2026-12-30",
+   "closes": "2026-12-31",
    "fee": "$30",
    "url": "https://codhillpoetryaward.submittable.com/submit",
    "note": "$1,000 prize; 48-70 pages.",
@@ -2524,11 +2513,11 @@
    "name": "Ohio University Press: Hollis Summers Poetry Prize",
    "type": "press",
    "status": "open",
-   "opens": null,
+   "opens": "2026-04-01",
    "closes": "2026-12-31",
-   "fee": "Check site",
-   "url": "https://winningwriters.com/the-best-free-literary-contests/award-winning-poems/award-winning-poetry-and-prose-2025",
-   "note": "$1,000 prize; full-length.",
+   "fee": "$30",
+   "url": "https://ohiouniversitypress.submittable.com",
+   "note": "$1,000 prize; 60-95 pages.",
    "list": "suggested"
   },
   {
@@ -2540,6 +2529,61 @@
    "fee": "$28",
    "url": "https://creativewriting.wisc.edu/submit/",
    "note": "Two $1,500 prizes; 50-90 pages.",
+   "list": "suggested"
+  },
+  {
+   "name": "The Cincinnati Review",
+   "type": "journal",
+   "status": "open",
+   "opens": "2026-12-01",
+   "closes": null,
+   "fee": "$1",
+   "url": "https://cincinnatireview.submittable.com/submit",
+   "note": "Print reading periods Sep, Dec & May; each closes when cap is reached, often within days. Up to 5 poems/10 pages; pays $30/page.",
+   "list": "suggested"
+  },
+  {
+   "name": "The Massachusetts Review",
+   "type": "journal",
+   "status": "open",
+   "opens": "2026-10-01",
+   "closes": "2027-04-30",
+   "fee": "$3",
+   "url": "https://massreview.org/new-submissions/",
+   "note": "2026-27 reading period open until May; closed May 1-Sep 30. Up to 6 poems; postal submissions free.",
+   "list": "suggested"
+  },
+  {
+   "name": "Persea Books: Lexi Rudnitsky Editor's Choice Award",
+   "type": "press",
+   "status": "upcoming",
+   "opens": "2027-01-01",
+   "closes": "2027-03-15",
+   "fee": "Check site",
+   "url": "https://www.perseabooks.com/lexi-rudnitsky-prize-award",
+   "note": "For poets with at least one published book; $2,000 advance & publication. Submittable only, 48+ pages.",
+   "list": "suggested"
+  },
+  {
+   "name": "Prairie Schooner: Raz/Shumaker Book Prize",
+   "type": "press",
+   "status": "upcoming",
+   "opens": "2027-01-15",
+   "closes": "2027-03-15",
+   "fee": "$25",
+   "url": "https://prairieschooner.unl.edu/?p=343",
+   "note": "Poetry & fiction book prize; $3,000 & publication by University of Nebraska Press. Runs Jan 15-Mar 15 each year.",
+   "list": "suggested"
+  },
+  {
+   "name": "Prairie Schooner",
+   "type": "journal",
+   "status": "upcoming",
+   "opens": "2027-02-01",
+   "closes": "2027-02-15",
+   "fee": "Free",
+   "url": "https://prairieschooner.submittable.com/submit",
+   "note": "Two windows yearly (Sep 1-15 & Feb 1-15) or until caps reached. Up to 7 poems; no AI-generated work.",
    "list": "suggested"
   }
  ]
